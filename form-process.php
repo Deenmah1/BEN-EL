@@ -43,23 +43,23 @@
 	
 	$subject = 'Contact Inquiry from Website';
 
-	$EmailTo = "info@yourdomain.com"; // Replace with your email.
+	$EmailTo = "beneletison@gmail.com";
     
 	// prepare email body text
 	$Body = "";
-	$Body .= "fname: ";
+	$Body .= "First Name: ";
 	$Body .= $fname;
 	$Body .= "\n";
-	$Body .= "lname: ";
+	$Body .= "Last Name: ";
 	$Body .= $lname;
 	$Body .= "\n";
-	$Body .= "email: ";
+	$Body .= "Email: ";
 	$Body .= $email;
 	$Body .= "\n";	
-	$Body .= "phone: ";
+	$Body .= "Phone: ";
 	$Body .= $phone;
 	$Body .= "\n";
-	$Body .= "message: ";
+	$Body .= "Message: ";
 	$Body .= $message;
 	$Body .= "\n";
 
