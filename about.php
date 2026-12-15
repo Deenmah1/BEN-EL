@@ -1,48 +1,10 @@
 <!DOCTYPE html>
-<html lang="zxx">
-<head>
-	<!-- Meta -->
-	<meta charset="utf-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
-	<meta name="description" content="">
-	<meta name="keywords" content="">
-	<meta name="author" content="Awaiken">
-	<!-- Page Title -->
-	<title>BEN-EL ETISON NIGERIA LIMITED</title>
-	<!-- Favicon Icon -->
-	<link rel="shortcut icon" type="image/x-icon" href="images/favicon.png">
-	<!-- Google Fonts Css-->
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
-	<!-- Bootstrap Css -->
-	<link href="css/bootstrap.min.css" rel="stylesheet" media="screen">
-	<!-- SlickNav Css -->
-	<link href="css/slicknav.min.css" rel="stylesheet">
-	<!-- Swiper Css -->
-	<link rel="stylesheet" href="css/swiper-bundle.min.css">
-	<!-- Font Awesome Icon Css-->
-	<link href="css/all.min.css" rel="stylesheet" media="screen">
-	<!-- Animated Css -->
-	<link href="css/animate.css" rel="stylesheet">
-	<!-- Magnific Popup Core Css File -->
-	<link rel="stylesheet" href="css/magnific-popup.css">
-	<!-- Mouse Cursor Css File -->
-	<link rel="stylesheet" href="css/mousecursor.css">
-	<!-- Main Custom Css -->
-	<link href="css/custom.css" rel="stylesheet" media="screen">
-</head>
+<html lang='en'>
+
+<?php include 'components/header.php'; ?>
+
 <body>
-	
-	<!-- Preloader Start -->
-	<div class="preloader">
-		<div class="loading-container">
-			<div class="loading"></div>
-			<div id="loading-icon"><img src="images/loader.png" alt=""></div>
-		</div>
-	</div>
-	<!-- Preloader End -->
+	<?php include 'components/preloader.php'; ?>
 	
 	<!-- Header Start -->
 	<header class="main-header">
@@ -51,7 +13,7 @@
 				<div class="container">
 					<!-- Logo Start -->
 					<a class="navbar-brand" href="./">
-						<img src="images/logo (3).svg" alt="Logo">
+						<img src="assets/images/logo (3).svg" alt="Logo">
 					</a>
 					<!-- Logo End -->
 					
@@ -59,23 +21,23 @@
 					<div class="collapse navbar-collapse main-menu">
 						<div class="nav-menu-wrapper">
 							<ul class="navbar-nav mr-auto" id="menu">
-								<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-								<li class="nav-item"><a class="nav-link" href="about.html">About Us</a>
-								<li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+								<li class="nav-item"><a class="nav-link" href="index.php">Home</a></li>
+								<li class="nav-item"><a class="nav-link" href="about.php">About Us</a>
+								<li class="nav-item"><a class="nav-link" href="services.php">Services</a></li>
 								<li class="nav-item submenu"><a class="nav-link" href="#">Pages</a>
 									<ul>
-										<li class="nav-item"><a class="nav-link" href="projects.html">Our Projects</a></li>
-										<li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
-										<li class="nav-item"><a class="nav-link" href="faqs.html">FAQs</a></li>
+										<li class="nav-item"><a class="nav-link" href="projects.php">Our Projects</a></li>
+										<li class="nav-item"><a class="nav-link" href="testimonials.php">Testimonials</a></li>
+										<li class="nav-item"><a class="nav-link" href="faqs.php">FAQs</a></li>
 									</ul>
 								</li>
-								<li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+								<li class="nav-item"><a class="nav-link" href="contact.php">Contact Us</a></li>
 							</ul>
 						</div>
 						
 						<!-- Header Btn Start -->
 						<div class="header-btn">
-							<a href="contact.html" class="btn-default btn-highlighted">Book Now</a>
+							<a href="contact.php" class="btn-default btn-highlighted">Book Now</a>
 						</div>
 						<!-- Header Btn End -->
 					</div>
@@ -120,13 +82,13 @@
 						<!-- About Us Image Start -->
 						<div class="about-us-image box-1">
 							<figure>
-								<img src="images/about-us-img1.jpeg" alt="">
+								<img src="assets/images/about-us-img1.jpeg" alt="">
 							</figure>
 							
 							<!-- About Us Image CTA Box Start -->
 							<div class="about-us-cta-box">
 								<div class="icon-box">
-									<img src="images/icon-about-us-cta-box.svg" alt="">
+									<img src="assets/images/icon-about-us-cta-box.svg" alt="">
 								</div>
 								<div class="about-us-cta-content">
 									<h2><span class="counter">10</span>+</h2>
@@ -140,7 +102,7 @@
 						<!-- About Us Image Start -->
 						<div class="about-us-image box-2">
 							<figure class="image-anime">
-								<img src="images/about-us-img2.jpeg" alt="">
+								<img src="assets/images/about-us-img2.jpeg" alt="">
 							</figure>
 						</div>
 						<!-- About Us Image End -->
@@ -171,7 +133,7 @@
 								<!-- About Us Item Header start -->
 								<div class="about-us-item-header">
 									<div class="icon-box">
-										<img src="images/icon-about-us-item-1.svg" alt="">
+										<img src="assets/images/icon-about-us-item-1.svg" alt="">
 									</div>
 									<div class="about-us-item-counter">
 										<h2><span class="counter">98</span>%</h2>
@@ -192,7 +154,7 @@
 								<!-- About Us Item Header start -->
 								<div class="about-us-item-header">
 									<div class="icon-box">
-										<img src="images/icon-about-us-item-2.svg" alt="">
+										<img src="assets/images/icon-about-us-item-2.svg" alt="">
 									</div>
 									<div class="about-us-item-counter">
 										<h2><span class="counter">598</span>+</h2>
@@ -214,7 +176,7 @@
 						<div class="about-us-footer wow fadeInUp" data-wow-delay="0.2s">
 							<!-- About Us Button start -->
 							<div class="about-us-btn">
-								<a href="about.html" class="btn-default">More About Us</a>
+								<a href="about.php" class="btn-default">More About Us</a>
 							</div>
 							<!-- About Us Button End -->
 							
@@ -222,7 +184,7 @@
 							<div class="about-author-box">
 								<div class="about-author-image">
 									<figure class="image-anime">
-										<img src="images/author-1.jpg" alt="">
+										<img src="assets/images/author-1.jpg" alt="">
 									</figure>
 								</div>
 								<div class="about-author-content">
@@ -270,7 +232,7 @@
 						<!-- Approach Item Start -->
 						<div class="approach-item wow fadeInUp">
 							<div class="icon-box">
-								<img src="images/icon-approach-item-1.svg" alt="">
+								<img src="assets/images/icon-approach-item-1.svg" alt="">
 							</div>
 							<div class="approach-item-content">
 								<h3>Our Mission</h3>
@@ -282,7 +244,7 @@
 						<!-- Approach Item Start -->
 						<div class="approach-item wow fadeInUp" data-wow-delay="0.2s">
 							<div class="icon-box">
-								<img src="images/icon-approach-item-2.svg" alt="">
+								<img src="assets/images/icon-approach-item-2.svg" alt="">
 							</div>
 							<div class="approach-item-content">
 								<h3>Our Vision</h3>
@@ -294,7 +256,7 @@
 						<!-- Approach Item Start -->
 						<div class="approach-item wow fadeInUp" data-wow-delay="0.4s">
 							<div class="icon-box">
-								<img src="images/icon-approach-item-3.svg" alt="">
+								<img src="assets/images/icon-approach-item-3.svg" alt="">
 							</div>
 							<div class="approach-item-content">
 								<h3>Our Reach</h3>
@@ -322,7 +284,7 @@
 						
 						<!-- Approach Cta Button Start -->
 						<div class="approach-cta-btn wow fadeInUp" data-wow-delay="0.2s">
-							<a href="contact.html" class="btn-default">Get in Touch</a>
+							<a href="contact.php" class="btn-default">Get in Touch</a>
 						</div>
 						<!-- Approach Cta Button End -->
 					</div>
@@ -374,7 +336,7 @@
 						
 						<!-- Core Value Button Start -->
 						<div class="core-value-btn wow fadeInUp" data-wow-delay="0.2s">
-							<a href="contact.html" class="btn-default">Get in Touch</a>
+							<a href="contact.php" class="btn-default">Get in Touch</a>
 						</div>
 						<!-- Core Value Button End -->
 						<!-- Section Title End -->
@@ -386,7 +348,7 @@
 					<!-- Core Value Image Start -->
 					<div class="core-value-image">
 						<figure class="image-anime reveal">
-							<img src="images/core-value-img.jpeg" alt="">
+							<img src="assets/images/core-value-img.jpeg" alt="">
 						</figure>
 					</div>
 					<!-- Core Value Image End -->
@@ -403,7 +365,7 @@
 			<!-- Selfhosted Video Start -->
 			<!-- <video autoplay muted loop id="introvideo"><source src="images/builtex-intro-video.mp4" type="video/mp4"></video> -->
 			<video autoplay muted loop id="introvideo">
-				<source src="images/background-video.mp4" type="video/mp4">
+				<source src="assets/images/background-video.mp4" type="video/mp4">
 			</video>
 			<!-- Selfhosted Video End -->
 			
@@ -430,14 +392,14 @@
 						<div class="intro-video-contact-list wow fadeInUp" data-wow-delay="0.4s">
 							<!-- Intro Video Button Start -->
 							<div class="intro-video-btn">
-								<a href="contact.html" class="btn-default btn-highlighted">Request Consultation</a>
+								<a href="contact.php" class="btn-default btn-highlighted">Request Consultation</a>
 							</div>
 							<!-- Intro Video Button End -->
 							
 							<!-- Intro Video Contact Item Start -->
 							<div class="intro-video-contact-item">
 								<div class="icon-box">
-									<img src="images/icon-phone-primary.svg" alt="">
+									<img src="assets/images/icon-phone-primary.svg" alt="">
 								</div>
 								<div class="intro-video-contact-item-content">
 									<p>Call us 24/7 on</p>
@@ -480,7 +442,7 @@
 						
 						<!-- Section Button Start -->
 						<!-- <div class="section-btn wow fadeInUp" data-wow-delay="0.4s">
-							<a href="team.html" class="readmore-btn">View Our Team</a>
+							<a href="team.php" class="readmore-btn">View Our Team</a>
 						</div> -->
 						<!-- Section Button End -->
 					<!-- </div> -->
@@ -494,7 +456,7 @@
 					<!-- <div class="team-item wow fadeInUp"> -->
 						<!-- Team Item Image Start -->
 						<!-- <div class="team-item-image"> -->
-							<!-- <a href="team-single.html" data-cursor-text="View">
+							<!-- <a href="team-single.php" data-cursor-text="View">
 								<figure class="image-anime">
 									<img src="images/team-1.jpg" alt="">
 								</figure>
@@ -505,7 +467,7 @@
 						<!-- Team Item Content Start -->
 						<!-- <div class="team-item-content">
 							<p>Founder & Director</p>
-							<h2><a href="team-single.html">Michael Anderson</a></h2>
+							<h2><a href="team-single.php">Michael Anderson</a></h2>
 						</div> -->
 						<!-- Team Item Content End -->
 					<!-- </div> -->
@@ -517,7 +479,7 @@
 					<!-- <div class="team-item wow fadeInUp" data-wow-delay="0.2s"> -->
 						<!-- Team Item Image Start -->
 						<!-- <div class="team-item-image">
-							<a href="team-single.html" data-cursor-text="View">
+							<a href="team-single.php" data-cursor-text="View">
 								<figure class="image-anime">
 									<img src="images/team-2.jpg" alt="">
 								</figure>
@@ -528,7 +490,7 @@
 						<!-- Team Item Content Start -->
 						<!-- <div class="team-item-content">
 							<p>Lead Architect</p>
-							<h2><a href="team-single.html">Emily Roberts</a></h2>
+							<h2><a href="team-single.php">Emily Roberts</a></h2>
 						</div> -->
 						<!-- Team Item Content End -->
 					<!-- </div> -->
@@ -540,7 +502,7 @@
 					<!-- <div class="team-item wow fadeInUp" data-wow-delay="0.4s"> -->
 						<!-- Team Item Image Start -->
 						<!-- <div class="team-item-image">
-							<a href="team-single.html" data-cursor-text="View">
+							<a href="team-single.php" data-cursor-text="View">
 								<figure class="image-anime">
 									<img src="images/team-3.jpg" alt="">
 								</figure>
@@ -551,7 +513,7 @@
 						<!-- Team Item Content Start -->
 						<!-- <div class="team-item-content">
 							<p>Project Director</p>
-							<h2><a href="team-single.html">Alexander Thomas</a></h2>
+							<h2><a href="team-single.php">Alexander Thomas</a></h2>
 						</div> -->
 						<!-- Team Item Content End -->
 					<!-- </div> -->
@@ -563,7 +525,7 @@
 					<!-- <div class="team-item wow fadeInUp" data-wow-delay="0.6s"> -->
 						<!-- Team Item Image Start -->
 						<!-- <div class="team-item-image">
-							<a href="team-single.html" data-cursor-text="View">
+							<a href="team-single.php" data-cursor-text="View">
 								<figure class="image-anime">
 									<img src="images/team-4.jpg" alt="">
 								</figure>
@@ -574,7 +536,7 @@
 						<!-- Team Item Content Start -->
 						<!-- <div class="team-item-content">
 							<p>Site Supervisor</p>
-							<h2><a href="team-single.html">Sophia Bennett</a></h2>
+							<h2><a href="team-single.php">Sophia Bennett</a></h2>
 						</div> -->
 						<!-- Team Item Content End -->
 					<!-- </div> -->
@@ -584,7 +546,7 @@
 				<!-- <div class="col-lg-12"> -->
 					<!-- Section Footer Text Start -->
 					<!-- <div class="section-footer-text wow fadeInUp" data-wow-delay="0.4s">
-						<p><span>Free</span>Strong, Stylish, and Durable Roofing Solutions - <a href="team.html">View all Members.</a></p>
+						<p><span>Free</span>Strong, Stylish, and Durable Roofing Solutions - <a href="team.php">View all Members.</a></p>
 					</div> -->
 					<!-- Section Footer Text End -->
 				<!-- </div> -->
@@ -616,7 +578,7 @@
 									<p>Every project is completed with precision, attention to detail, and the highest construction standards.</p>
 								</div> -->
 								<!-- <div class="expertise-item-btn">
-									<a href="contact.html" class="readmore-btn">Get in Touch</a>
+									<a href="contact.php" class="readmore-btn">Get in Touch</a>
 								</div>
 							</div>
 						</div> -->
@@ -700,7 +662,7 @@
 						<div class="faq-content-footer wow fadeInUp">
 							<!-- Faq Content Button Start -->
 							<div class="faq-content-btn">
-								<a href="faqs.html" class="btn-default">View All Faqs</a>
+								<a href="faqs.php" class="btn-default">View All Faqs</a>
 							</div>
 							<!-- Faq Content Button End -->
 							
@@ -814,22 +776,22 @@
 							<div class="satisfy-client-images">
 								<div class="satisfy-client-image">
 									<figure class="image-anime">
-										<img src="images/author-1.jpg" alt="">
+										<img src="assets/images/author-1.jpg" alt="">
 									</figure>
 								</div>
 								<div class="satisfy-client-image">
 									<figure class="image-anime">
-										<img src="images/author-2.jpg" alt="">
+										<img src="assets/images/author-2.jpg" alt="">
 									</figure>
 								</div>
 								<div class="satisfy-client-image">
 									<figure class="image-anime">
-										<img src="images/author-3.jpg" alt="">
+										<img src="assets/images/author-3.jpg" alt="">
 									</figure>
 								</div>
 								<div class="satisfy-client-image">
 									<figure class="image-anime">
-										<img src="images/author-4.jpg" alt="">
+										<img src="assets/images/author-4.jpg" alt="">
 									</figure>
 								</div>
 							</div>
@@ -868,7 +830,7 @@
 								<p>Ready to start your project? Let's build something great together.</p>
 							</div>
 							<div class="testimonial-cta-btn">
-								<a href="contact.html" class="btn-default">Get a Free Quote</a>
+								<a href="contact.php" class="btn-default">Get a Free Quote</a>
 							</div>
 						</div>
 						<!-- Testimonial Cta Body End -->
@@ -886,7 +848,7 @@
                                     <div class="testimonial-item">	
                                         <div class="testimonial-item-image">
                                             <figure>
-                                                <img src="images/testimonials1.jpeg" alt="">
+                                                <img src="assets/images/testimonials1.jpeg" alt="">
                                             </figure>
                                         </div>
                                         <div class="testimonial-item-content">
@@ -902,7 +864,7 @@
                                     <div class="testimonial-item">	
                                         <div class="testimonial-item-image">
                                             <figure>
-                                                <img src="images/testimonials2.jpeg" alt="">
+                                                <img src="assets/images/testimonials2.jpeg" alt="">
                                             </figure>
                                         </div>
                                         <div class="testimonial-item-content">
@@ -918,7 +880,7 @@
                                     <div class="testimonial-item">	
                                         <div class="testimonial-item-image">
                                             <figure>
-                                                <img src="images/testimonials3.jpeg" alt="">
+                                                <img src="assets/images/testimonials3.jpeg" alt="">
                                             </figure>
                                         </div>
                                         <div class="testimonial-item-content">
@@ -934,7 +896,7 @@
                                     <div class="testimonial-item">	
                                         <div class="testimonial-item-image">
                                             <figure>
-                                                <img src="images/testimonials4.jpeg" alt="">
+                                                <img src="assets/images/testimonials4.jpeg" alt="">
                                             </figure>
                                         </div>
                                         <div class="testimonial-item-content">
@@ -956,15 +918,15 @@
 						<div class="satisfy-client-images">
 							<div class="satisfy-client-image">
 								<figure>
-									<img src="images/author-1.jpg" alt="">
+									<img src="assets/images/author-1.jpg" alt="">
 								</figure>
 							</div>
 							<div class="satisfy-client-image add-more">
-								<img src="images/icon-phone-primary.svg" alt="">
+								<img src="assets/images/icon-phone-primary.svg" alt="">
 							</div>
 						</div>
 						<!-- Satisfy Client Images End -->
-						<p>Let's connect and start building your project today. <a href="testimonials.html">View our all reviews.</a></p>
+						<p>Let's connect and start building your project today. <a href="testimonials.php">View our all reviews.</a></p>
 						<ul>
 							<li><span class="counter">4.9</span></li>
 							<li>
@@ -984,141 +946,6 @@
 	</div>
 	<!-- Our Testimonial Section End -->
 	
-	<!-- Main Footer Start -->
-	<footer class="main-footer dark-section">
-		<div class="container">
-			<div class="row">
-				<div class="col-lg-12">
-					<!-- Footer Header Start -->
-					<div class="footer-header">
-						<!-- Footer Logo Start -->
-						<div class="footer-logo">
-							<img src="images/logo.svg" alt="">
-						</div>
-						<!-- Footer Logo End -->
-						
-						<!-- Footer Social Links Start -->
-						<div class="footer-social-links">
-							<ul>
-								<!-- <li><a href="#"><i class="fa-brands fa-pinterest-p"></i></a></li> -->
-								<!-- <li><a href="#"><i class="fa-brands fa-x-twitter"></i></a></li> -->
-								<li><a href="https://www.facebook.com/profile.php?id=61579246516439" target="blank"><i class="fa-brands fa-facebook-f"></i></a></li>
-								<!-- <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li> -->
-							</ul>
-						</div>
-						<!-- Footer Social Links End -->
-					</div>
-					<!-- Footer Header End -->
-				</div>
-				
-				<div class="col-xl-12">
-                    <!-- Footer Links Box Start -->
-                    <div class="footer-links-box">
-                        <!-- Footer Contact Box Start -->
-                        <div class="footer-links footer-contact-box">
-                            <ul>
-                                <li><img src="images/icon-phone-white.svg" alt=""><a href="tel:+2349117809762">+234 911 780 9762</a></li>
-                                <li><img src="images/icon-mail-white.svg" alt=""><a href="mailto:beneletison@gmail.com">beneletison@gmail.com</a></li>
-                                <li><img src="images/icon-location-white.svg" alt="">Nigeria</li>
-                            </ul>
-                        </div>
-                        <!-- Footer Contact Box End -->
-
-                        <!-- Footer Links Start -->
-                        <div class="footer-links">
-                            <h2>Quick Links</h2>
-                            <ul>
-                                <li><a href="index.html">Home</a></li>
-                                <li><a href="about.html">About Us</a></li>
-                                <li><a href="services.html">Our Services</a></li>
-                                <li><a href="projects.html">Our Projects</a></li>
-                                <li><a href="contact.html">Contact Us</a></li>
-                            </ul>
-                        </div>
-                        <!-- Footer Links End -->
-
-                        <!-- Footer Links Start -->
-                        <div class="footer-links">
-                            <h2>Our Services</h2>
-                            <ul>
-                                <li><a href="service-single.html">Residential Installation</a></li>
-                                <li><a href="service-single.html">Commercial Installation</a></li>
-                                <li><a href="service-single.html">Industrial Installation</a></li>
-                                <li><a href="service-single.html">CCTV INstallation</a></li>
-                                <li><a href="service-single.html">Technical consultancy</a></li>
-                                <li><a href="service-single.html">Elctrical Design and Installation</a></li>
-                                <li><a href="service-single.html">Solar PV Installation Training</a></li>
-                                <li><a href="service-single.html">Sales of Solar and Electrical Materials</a></li>
-                            </ul>
-                        </div>
-                        <!-- Footer Links End -->
-
-                        <!-- Footer Newsletter Form Start -->
-                        <div class="footer-links footer-newsletter-box">
-                            <h2>Newsletter</h2>
-                            <form id="newslettersForm" action="#" method="POST">
-                                <div class="form-group">
-                                    <input type="email" name="mail" class="form-control" id="mail" placeholder="Enter Email Address*" required>
-                                    <button type="submit" class="newsletter-btn"><img src="images/arrow-primary.svg" alt=""></button>
-                                </div>
-                            </form>
-                            <p>*Subscribe to get the latest updates,  tips, and project insights.</p>
-                        </div>
-                        <!-- Footer Newsletter Form End -->
-                    </div>
-                    <!-- Footer Links Box End -->
-                </div>
-            </div>
-        </div>
-		
-		<!-- Footer Copyright Start -->
-		<div class="footer-copyright">
-			<div class="container">
-				<div class="row">
-					<div class="col-lg-12">
-						<!-- Footer Copyright Text Start -->
-						<div class="footer-copyright-text">
-							<p>Copyright © 2026 All Rights Reserved.</p>
-						</div>
-						<!-- Footer Copyright Text End -->
-					</div>
-				</div>
-			</div>
-		</div>
-		<!-- Footer Copyright End -->
-	</footer>
-	<!-- Main Footer End -->
-	
-	<!-- Jquery Library File -->
-	<script src="js/jquery-3.7.1.min.js"></script>
-	<!-- Bootstrap js file -->
-	<script src="js/bootstrap.min.js"></script>
-	<!-- Validator js file -->
-	<script src="js/validator.min.js"></script>
-	<!-- SlickNav js file -->
-	<script src="js/jquery.slicknav.js"></script>
-	<!-- Swiper js file -->
-	<script src="js/swiper-bundle.min.js"></script>
-	<!-- Counter js file -->
-	<script src="js/jquery.waypoints.min.js"></script>
-	<script src="js/jquery.counterup.min.js"></script>
-	<!-- Magnific js file -->
-	<script src="js/jquery.magnific-popup.min.js"></script>
-	<!-- SmoothScroll -->
-	<script src="js/SmoothScroll.js"></script>
-	<!-- Parallax js -->
-	<script src="js/parallaxie.js"></script>
-	<!-- MagicCursor js file -->
-	<script src="js/gsap.min.js"></script>
-	<script src="js/magiccursor.js"></script>
-	<!-- Text Effect js file -->
-	<script src="js/SplitText.min.js"></script>
-	<script src="js/ScrollTrigger.min.js"></script>
-	<!-- YTPlayer js File -->
-	<script src="js/jquery.mb.YTPlayer.min.js"></script>
-	<!-- Wow js file -->
-	<script src="js/wow.min.js"></script>
-	<!-- Main Custom js file -->
-	<script src="js/function.js"></script>
+	<?php include 'components/footer.php';?>
 </body>
 </html>
