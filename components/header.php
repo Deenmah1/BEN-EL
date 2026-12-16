@@ -1,5 +1,3 @@
-<?php require 'config/db.php';?>
-
 <head>
 	<!-- Meta -->
 	<meta charset='utf-8'>
